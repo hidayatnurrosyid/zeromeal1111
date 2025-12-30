@@ -82,7 +82,8 @@ fun HomeScreen(
             ExpiringSoonSection(
                 items = uiState.filteredExpiringItems,
                 onSeeAllClick = {
-                    navController.navigate(Screen.Stock.route)
+                    navController.navigate(Screen.Stock.rout
+                            e)
                 }
             )
             
